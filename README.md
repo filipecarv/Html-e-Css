@@ -14,6 +14,6 @@
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
 />
-# <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=1000&pause=2000&color=FF7B00&Right=true&Right=true&width=500&lines=Html+e+Css" alt="Typing SVG" />
+# <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=2000&color=FF7B00&Right=true&Right=true&width=500&lines=Html+e+Css" alt="Typing SVG" />
 
 Aqui nesta pasta esta alguns codigos em <strong>Html e Css</strong> que fiz ou estou fazendo para maior conhecimento!
